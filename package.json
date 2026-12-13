@@ -1,0 +1,16 @@
+{
+  "name": "aeo-tracker",
+  "version": "0.1.0",
+  "description": "Track whether AI assistants name your brand when buyers ask who to hire. Answer Engine Optimization measurement, by presence rather than position.",
+  "type": "module",
+  "bin": { "aeo": "bin/aeo.mjs" },
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/run.mjs" },
+  "keywords": ["aeo", "answer-engine-optimization", "llm", "seo", "brand-monitoring", "chatgpt", "visibility"],
+  "license": "MIT",
+  "author": "Vijay Kumar Nayak",
+  "repository": { "type": "git", "url": "git+https://github.com/vijay9010/aeo-tracker.git" },
+  "bugs": { "url": "https://github.com/vijay9010/aeo-tracker/issues" },
+  "homepage": "https://github.com/vijay9010/aeo-tracker#readme"
+}
