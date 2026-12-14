@@ -16,10 +16,11 @@ No dependencies. Node 18+.
 ## Install
 
 ```
-npx aeo-tracker --help
+npx github:vijay9010/aeo-tracker --help
 ```
 
-Or clone it and run `node bin/aeo.mjs`.
+Or clone it and run `node bin/aeo.mjs`. Nothing to install either way — it
+has no dependencies.
 
 ## Quick start
 
